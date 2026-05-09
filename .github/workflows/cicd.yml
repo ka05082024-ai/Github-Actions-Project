@@ -34,7 +34,7 @@ jobs:
         sudo apt-get install trivy -y
     
     - name: Trivy FS Scan
-      run: trivy fs --format json -o fs-report.json
+      run: trivy fs --format json -o fs-report.json .
 
     - name: Gitleaks Installations
       run: sudo apt install gitleaks -y
